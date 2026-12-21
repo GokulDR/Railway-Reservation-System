@@ -1,4 +1,54 @@
 # Railway-Reservation-System
+
+# Reg No:212225040095
+# Name: GOKUL D R
+# Date:
+
+
+# AIM:
+To develop the Railway Reservation System using Star UML.
+
+# Problem Statement:
+1.The manual railway ticket booking system is time-consuming, error-prone, and inconvenient for both passengers and railway staff, especially during peak travel periods.
+
+2.Passengers often face difficulties such as unavailability of real-time seat information, long queues at booking counters, and a lack of transparency in ticket status.
+
+3.Railway authorities struggle to manage and update train schedules, coach configurations, ticket quotas, and passenger records using traditional systems.
+
+4.There is a need for an automated, centralized Railway Reservation System that provides real-time access to train schedules, seat availability, fare details, and booking status.
+
+5.The system should allow users to easily search trains, reserve or cancel tickets, view PNR status, and receive confirmation through SMS/email while ensuring secure payment processing.
+
+
+UML DIAGRAMS
+
+# USE CASE DIAGRAM
+
+A use case diagram is a graphical depiction of a user's possible interactions with a system. The use cases are represented by either circles or ellipses. The actors are often shown as stick figures.
+
+UML is the modeling toolkit that you can use to build your diagrams. Use cases are represented with a labeled oval shape.
+
+Stick figures represent actors in the process, and the actor's participation in the system is modeled with a line between the actor and use case.
+# UML use case diagrams are ideal for:
+
+Representing the goals of system-user interactions
+
+Defining and organizing functional requirements in a system
+
+Specifying the context and requirements of a system
+
+→ Modeling the basic flow of events in a sina use case.
+
+<img width="1919" height="1079" alt="Screenshot 2026-08-22 171125" src="https://github.com/user-attachments/assets/f04df080-aeb9-429d-ab4c-9ee42aa05c9b" />
+
+
+
+
+
+
+
+# CLASS DIAGRAM
+# Railway-Reservation-System
 <img width="1919" height="1076" alt="Screenshot 2026-08-22 175022" src="https://github.com/user-attachments/assets/d132be5b-cb52-4e14-ab81-1d6709736674" />
 
 
